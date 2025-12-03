@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|solutionrelative:lab11.1C\u002B\u002B\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|solutionrelative:lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\Process.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|solutionrelative:lab11.1C\u002B\u002B\\Process.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\Process.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B27BEFD-3B2C-4E59-9810-C4A44EA84E3F}|lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.vcxproj|solutionrelative:lab11.1C\u002B\u002B\\Process.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Process.h",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\Process.h",
+              "RelativeDocumentMoniker": "lab11.1C\u002B\u002B\\Process.h",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\Process.h",
+              "RelativeToolTip": "lab11.1C\u002B\u002B\\Process.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-01T20:08:17.433Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Process.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\Process.cpp",
+              "RelativeDocumentMoniker": "lab11.1C\u002B\u002B\\Process.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\Process.cpp",
+              "RelativeToolTip": "lab11.1C\u002B\u002B\\Process.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T20:07:58.378Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\main.cpp",
+              "RelativeDocumentMoniker": "lab11.1C\u002B\u002B\\main.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\main.cpp",
+              "RelativeToolTip": "lab11.1C\u002B\u002B\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T20:08:03.265Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab11.1C\u002B\u002B.cpp",
+              "DocumentMoniker": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.cpp",
+              "RelativeDocumentMoniker": "lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.cpp",
+              "ToolTip": "C:\\Users\\NitroPC\\Desktop\\Student\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.cpp",
+              "RelativeToolTip": "lab11.1C\u002B\u002B\\lab11.1C\u002B\u002B.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-01T20:06:14.495Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
